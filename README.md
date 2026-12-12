@@ -22,17 +22,6 @@ Technical Skills
 - Programming: Python
 - Web Technologies: HTML5, CSS3
 
-Projects
-
-Plant Care AI
-
-An AI-based plant disease detection application.
-
-- Upload plant leaf images.
-- Identify potential plant diseases.
-- Display prediction confidence.
-- Provide treatment suggestions.
-
 Areas of Interest
 
 - Software Development
